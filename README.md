@@ -22,7 +22,7 @@ Ahhh, enough yapping already, thanks for reading this far, either you are really
 
 <div align="center">
     <a href="https://www.linkedin.com/in/kabyik-kayal/"><img src="/Assets/Linkedin.gif" width="80"/></a>
-    <a href="mailto:mail@kabyik.dev"><img src="/Assets/Gmail.gif" width="80"/></a>
+    <a href="mailto:mail@kabyik.in"><img src="/Assets/Gmail.gif" width="80"/></a>
     <a href="https://x.com/KabyikKayal"><img src="/Assets/Twitter.gif" width="80"/></a>
     <p align="center"><i>"A book must be the axe for the frozen sea within us."</i> ~ Franz Kafka</p>
     <img src="https://komarev.com/ghpvc/?username=Kabyik-Kayal&label=profile+views&color=0e75b6&style=flat" alt="profile-views"/>
